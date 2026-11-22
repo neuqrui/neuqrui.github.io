@@ -7,12 +7,7 @@
 #main{min-width:0}.section{margin-bottom:24px;scroll-margin-top:85px}.about{margin-top:0}.about p{margin-bottom:.7em}.about-connect{margin-top:10px}h2{font-size:21px;font-weight:700;line-height:1.2;margin:1em 0 .5em;padding-bottom:.5em;border-bottom:1px solid var(--border)}.news-list{margin:.5em 0;padding-left:2em}.news-list li{margin-bottom:.5em}.section-heading{display:flex;align-items:baseline;gap:15px;border-bottom:1px solid var(--border);margin:1em 0 .5em}.section-heading h2{flex:1;margin:0;border:0}.full-list{font-size:13px}.section-note{font-size:13px;color:#7a8288;margin:0 0 .5em}.section-note span{margin-left:12px}
 /* The reference's paper-box proportions, alignment, image shadow and badge. */
 .paper-box{display:flex;justify-content:left;align-items:center;flex-direction:row;flex-wrap:wrap;border-bottom:1px #efefef solid;padding:2em 0}.paper-box-image{justify-content:left;display:flex;width:40%;max-width:40%;min-width:200px;order:1}.figure-wrap{width:100%;max-width:400px;position:relative}.paper-figure{display:block}.paper-box-image img{display:block;width:100%;max-width:400px;height:auto;max-height:none;box-shadow:3px 3px 6px #888;object-fit:contain}.paper-box-image a:hover img{box-shadow:0 0 10px rgba(0,0,0,.25)}.paper-box-text{width:60%;max-width:60%;padding-left:2em;order:2;min-width:0}.badge{padding-left:1rem;padding-right:1rem;position:absolute;z-index:1;top:.5em;left:-.5em;color:white;background:#00369f;font-size:.8em;line-height:1.5;pointer-events:none}.paper-box h3{font-size:1em;font-weight:400;line-height:1.5;margin:0 0 .5em}.paper-box h3 a{text-decoration:underline}.authors{font-size:1em;line-height:1.5;margin:0 0 .6em}.authors strong{border-bottom:1px solid var(--text)}.paper-summary{padding-left:2em;margin:.5em 0 0;font-size:1em;line-height:1.5}.paper-summary li{margin-bottom:.5em}
-/* Publication venue and resource links. */
-.paper-venue {
-  color: #224b8d;
-  font-size: .95rem;
-  margin: 0 0 .75rem;
-}
+/* Paper resource links. */
 .paper-links {
   display: flex;
   flex-wrap: wrap;
